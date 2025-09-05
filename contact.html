@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+  <style>html { opacity: 0; }</style>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>contact</title>
+
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/main.min.css?_v=20250905121555">
+
+  <script defer="defer" src="js/main.min.js?_v=20250905121555"></script>
+</head>
+
+  <body>
+    <div class="wrapper">
+      <header class="header header--secondery">
+	<div class="header__container">
+		<a href="#" class="header__logo"><img src="images/logo.svg" alt="logo"></a>
+		<div class="header__menu menu">
+			<nav class="menu__body">
+				<ul class="menu__list">
+          <li class="menu__item"><a href="about.html" class="menu__link">About Us</a></li>
+          <li class="menu__item"><a href="services.html" class="menu__link">Services</a></li>
+          <li class="menu__item"><a href="work.html" class="menu__link">Work</a></li>
+          <li class="menu__item"><a href="news.html" class="menu__link">News</a></li>
+          <li class="menu__item"><a href="contact.html" class="menu__link">Contacts</a></li>
+				</ul>
+			</nav>
+		</div>
+		<div class="contact-header header__contact">
+			<div class="contact-header__block">
+				<div class="contact-header__image"><img src="images/iphone.svg" alt="Image"></div>
+				<div class="contact-header__body">
+					<div class="contact-header__text">Call us</div>
+					<a href="tel:4055550128" class="contact-header__content">(405) 555-0128</a>
+				</div>
+			</div>
+			<div class="contact-header__block">
+				<div class="contact-header__image"><img src="images/chat.svg" alt="Image"></div>
+				<div class="contact-header__body">
+					<div class="contact-header__text">Talk to us</div>
+					<a href="mailto:hello@createx.com" class="contact-header__content">hello@createx.com</a>
+				</div>
+			</div>
+			<button type="button" class="icon-menu menu__icon"><span></span></button>
+		</div>
+	</div>
+</header>
+
+      <main class="page">
+			<section class="hero--top page-hero page-hero--contact">
+				<div class="page-hero__container">
+					<ul class="breadcrumbs">
+						<li class="breadcrumbs__item">
+							<a href="#" class="breadcrumbs__link">Homepage</a>
+						</li>
+						<li class="breadcrumbs__item">
+							<a class="breadcrumbs__link">CONTACTS</a>
+						</li>
+					</ul>
+					<h1 class="page-hero__title">CONTACTS</h1>
+					<p class="page-hero__text">Contact us for all your construction needs. We always welcome any questions and comments.</p>
+				</div>
+			</section>
+			<section class="content lion">
+				<div class="content__container">
+					<div class="block content__block">
+						<h3 class="block__title">Contact us</h3>
+						<p class="block__text">Please complete the form. Detailed information will help us to make a tuned offer.</p>
+					</div>
+					<div class="contacts__content">
+						<picture><source srcset="images/contacts-image.webp" type="image/webp"><img class="contacts__image" src="images/contacts-image.jpg" alt="Image"></picture>
+						<form action="#" class="form-contacts">
+						  <div class="form-contacts__line">
+							 <label class="form-contacts__field form-field">
+								<span class="form-field__caption">Name*</span>
+								<input type="email" name="name" required placeholder="Your name" class="form-field__input">
+							 </label>
+							 <label class="form-contacts__field form-field">
+								<span class="form-field__caption">I am interested in</span>
+								<select name="insterested" class="form-field__input form-field__select">
+								  <option value="">Choose interested</option>
+								  <option value="Interior_Design">Interior Design</option>
+								</select>
+							 </label>
+						  </div>
+						  <div class="form-contacts__line"> 
+							 <label class="form-contacts__field form-field form-field--gray">
+								<span class="form-field__caption">Phone*</span>
+								<input type="tel" name="phone" required placeholder="Your phone number" class="form-field__input">
+							 </label>
+							 <label class="form-contacts__field form-field form-field--gray">
+								<span class="form-field__caption">Location</span>
+								<select name="location" class="form-field__input form-field__select" required>
+								  <option value="">Choose location</option>
+								  <option value="New_York">New York</option>
+								</select>
+							 </label>
+						  </div>
+						  <div class="form-contacts__line">
+							 <label class="form-contacts__field">
+								<span class="form-field__caption">Email</span>
+								<input type="email" name="email" placeholder="Your working email" class="form-field__input">
+							 </label>
+							 <fieldset class="form-field form-contacts__fields">
+								<legend class="form-field__caption">Preferred contact method</legend>
+								<div class="form-field__flex">
+								  <label class="custom-radio form-contacts__radio">
+									 <input type="radio" name="contact_method" value="Phone" class="custom-radio__input">
+									 <span class="custom-radio__text">Phone</span>
+								  </label>
+								  <label class="custom-radio form-contacts__radio">
+									 <input type="radio" name="contact_method" value="Email" class="custom-radio__input">
+									 <span class="custom-radio__text">Email</span>
+								  </label>
+								  <label class="custom-radio form-contacts__radio">
+									 <input type="radio" name="contact_method" value="Viber" class="custom-radio__input">
+									 <span class="custom-radio__text">Viber</span>
+								  </label>
+								</div>
+							 </fieldset>
+						  </div>
+						  <label class="form-contacts__field form-contacts__field--big">
+							 <span class="form-field__caption">Message*</span>
+							 <textarea name="message" placeholder="Your message" class="form-field__input form-field__input--big"></textarea>
+						  </label>
+						  <div class="form-contacts__bottom">
+								<div class="custom-checkbox">
+									<input id="formAgreement" type="checkbox" class="custom-checkbox__input">
+									<label for="formAgreement" class="custom-checkbox__text">I agree to receive communications from Createx Construction Bureau.</label>
+								</div>
+								<button type="submit" class="learn-block__link custom-checkbox__btn">send request</button>
+							</div>
+						</form>
+					 </div>
+				</div>
+			</section>
+			<section class="offices">
+				<div class="offices__container">
+					<div class="offices__block block">
+						<h3 class="block__title">Our offices</h3>
+						<p class="block__text">Give us a call, send us a note or visit our office. We can’t wait to hear from you!</p>
+					</div>
+					<div class="offices__body">
+						<div class="offices__block">
+							<div class="offices__title">New York, USA</div>
+							<div class="offices__text">8502 Preston Rd. Inglewood, New York 98380</div>
+							<a href="#" class="offices__link">See on the map</a>
+							<address class="offices__adress">
+								<span class="offices__item">
+									<span class="offices__name">call</span>
+									<a href="tel:4055550128">(405) 555-0128</a>
+								</span>
+								<span class="offices__item">
+									<span class="offices__name">Email:</span>
+									<a href="Email:hello@createx.com">hello@createx.com</a>
+								</span>
+								<span class="offices__item">
+									<span class="offices__name">Schedule:</span>
+									<span class="offices__time">Mon - Fri 9:00 - 18:00</span>
+								</span>
+							</address>
+						</div>
+						<div class="offices__block">
+							<div class="offices__title">New York, USA</div>
+							<div class="offices__text">8502 Preston Rd. Inglewood, New York 98380</div>
+							<a href="#" class="offices__link">See on the map</a>
+							<address class="offices__adress">
+								<span class="offices__item">
+									<span class="offices__name">call</span>
+									<a href="tel:4055550128">(405) 555-0128</a>
+								</span>
+								<span class="offices__item">
+									<span class="offices__name">Email:</span>
+									<a href="Email:hello@createx.com">hello@createx.com</a>
+								</span>
+								<span class="offices__item">
+									<span class="offices__name">Schedule:</span>
+									<span class="offices__time">Mon - Fri 9:00 - 18:00</span>
+								</span>
+							</address>
+						</div>
+						<div class="offices__block">
+							<div class="offices__title">New York, USA</div>
+							<div class="offices__text">8502 Preston Rd. Inglewood, New York 98380</div>
+							<a href="#" class="offices__link">See on the map</a>
+							<address class="offices__adress">
+								<span class="offices__item">
+									<span class="offices__name">call</span>
+									<a href="tel:4055550128">(405) 555-0128</a>
+								</span>
+								<span class="offices__item">
+									<span class="offices__name">Email:</span>
+									<a href="Email:hello@createx.com">hello@createx.com</a>
+								</span>
+								<span class="offices__item">
+									<span class="offices__name">Schedule:</span>
+									<span class="offices__time">Mon - Fri 9:00 - 18:00</span>
+								</span>
+							</address>
+						</div>
+					</div>
+					<div class="offices__social social-offices">
+						<div class="block social-offices__block">
+							<h3 class="block__title">Find us at</h3>
+						</div>
+						<ul class="social-offices__items">
+							<li class="social-offices__item">
+								<a href="#" target="_blank" class="social-offices__link">
+									<svg width="24.000000" height="24.000000" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+										<defs/>
+										<g opacity="0.600000">
+											<path d="M22 11.74C22 17.12 17.6 21.48 12.18 21.48C10.46 21.48 8.84 21.04 7.43 20.27L2 22L3.77 16.77C2.87 15.3 2.36 13.58 2.36 11.74C2.36 6.36 6.75 2 12.18 2C17.6 2 22 6.36 22 11.74ZM12.18 3.55C7.62 3.55 3.92 7.22 3.92 11.74C3.92 13.53 4.51 15.19 5.5 16.54L4.46 19.58L7.64 18.57C8.94 19.43 10.5 19.93 12.18 19.93C16.73 19.93 20.43 16.25 20.43 11.74C20.43 7.22 16.73 3.55 12.18 3.55ZM17.13 13.98C17.07 13.88 16.91 13.82 16.67 13.7C16.43 13.58 15.25 13 15.03 12.93C14.81 12.85 14.65 12.81 14.49 13.05C14.33 13.28 13.87 13.82 13.73 13.98C13.58 14.14 13.44 14.16 13.2 14.04C12.96 13.92 12.19 13.67 11.27 12.86C10.55 12.22 10.07 11.44 9.93 11.2C9.79 10.96 9.91 10.83 10.04 10.72C10.14 10.61 10.28 10.44 10.4 10.3C10.52 10.16 10.56 10.06 10.64 9.9C10.72 9.74 10.68 9.6 10.62 9.48C10.56 9.36 10.08 8.19 9.87 7.71C9.67 7.23 9.47 7.31 9.33 7.31C9.19 7.31 9.03 7.29 8.87 7.29C8.71 7.29 8.45 7.35 8.23 7.59C8.01 7.83 7.39 8.41 7.39 9.58C7.39 10.75 8.25 11.89 8.37 12.05C8.49 12.21 10.04 14.7 12.48 15.66C14.93 16.61 14.93 16.29 15.37 16.25C15.81 16.21 16.79 15.67 17 15.12C17.19 14.56 17.19 14.08 17.13 13.98Z"/>
+										</g>
+									</svg>
+								</a>
+							</li>
+							<li class="social-offices__item">
+								<a href="#" target="_blank" class="social-offices__link">
+									<svg width="24.000000" height="24.000000" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+										<defs/>
+										<g opacity="0.600000">
+											<path d="M12 2C6.47 2 2 6.14 2 11.25C2 14.17 3.45 16.77 5.72 18.46L5.72 22L9.13 20.13C10.04 20.38 11 20.51 12 20.51C17.52 20.51 22 16.37 22 11.25C22 6.14 17.52 2 12 2ZM12.99 14.46L10.44 11.75L5.47 14.46L10.94 8.66L13.55 11.38L18.45 8.66L12.99 14.46Z"/>
+										</g>
+									</svg>									
+								</a>
+							</li>
+							<li class="social-offices__item">
+								<a href="#" target="_blank" class="social-offices__link">
+									<svg width="24.000000" height="24.000000" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+										<defs/>
+										<g opacity="0.600000">
+											<path d="M17.56 1L14.78 1C11.66 1 9.64 3.12 9.64 6.41L9.64 8.91L6.85 8.91C6.61 8.91 6.41 9.11 6.41 9.35L6.41 12.97C6.41 13.22 6.61 13.42 6.85 13.42L9.64 13.42L9.64 22.55C9.64 22.79 9.84 23 10.08 23L13.72 23C13.97 23 14.16 22.79 14.16 22.55L14.16 13.42L17.43 13.42C17.67 13.42 17.86 13.22 17.86 12.97L17.86 9.35C17.86 9.24 17.82 9.12 17.74 9.04C17.65 8.95 17.54 8.91 17.43 8.91L14.16 8.91L14.16 6.79C14.16 5.77 14.4 5.26 15.69 5.26L17.56 5.25C17.8 5.25 17.99 5.05 17.99 4.81L17.99 1.45C17.99 1.2 17.8 1 17.56 1Z"/>
+										</g>
+									</svg>									
+								</a>
+							</li>
+							<li class="social-offices__item">
+								<a href="#" target="_blank" class="social-offices__link">
+									<svg width="24.000000" height="24.000000" viewBo xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+										<defs/>
+										<g opacity="0.600000">
+											<path d="M22.5 5.77C21.72 6.09 20.89 6.32 20.02 6.42C20.91 5.91 21.59 5.1 21.91 4.14C21.08 4.61 20.16 4.95 19.18 5.14C18.39 4.33 17.27 3.83 16.03 3.83C13.65 3.83 11.73 5.68 11.73 7.96C11.73 8.28 11.76 8.6 11.84 8.9C8.26 8.73 5.08 7.08 2.96 4.59C2.59 5.2 2.38 5.91 2.38 6.66C2.38 8.09 3.14 9.36 4.29 10.09C3.59 10.07 2.92 9.89 2.34 9.58L2.34 9.63C2.34 11.63 3.83 13.29 5.79 13.67C5.43 13.77 5.05 13.82 4.66 13.82C4.38 13.82 4.11 13.79 3.85 13.74C4.4 15.38 5.99 16.57 7.87 16.61C6.4 17.71 4.54 18.37 2.52 18.37C2.17 18.37 1.83 18.35 1.5 18.31C3.4 19.49 5.66 20.17 8.1 20.17C16.02 20.17 20.35 13.88 20.35 8.43L20.34 7.9C21.19 7.32 21.92 6.59 22.5 5.77Z"/>
+										</g>
+									</svg>									
+								</a>
+							</li>
+							<li class="social-offices__item">
+								<a href="#" target="_blank" class="social-offices__link">
+									<svg width="24" height="24" viewBo xmlns="http://www.w3.org/2000/svg">
+										<g opacity="0.6">
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M21.3903 4.11358C22.4182 4.39044 23.2288 5.20086 23.5055 6.22899C24.0197 8.10691 23.9999 12.0213 23.9999 12.0213C23.9999 12.0213 23.9999 15.9158 23.5057 17.7939C23.2288 18.8218 22.4184 19.6324 21.3903 19.9091C19.5122 20.4035 12 20.4035 12 20.4035C12 20.4035 4.50731 20.4035 2.60961 19.8895C1.58148 19.6127 0.771054 18.802 0.4942 17.7741C0 15.9158 0 12.0015 0 12.0015C0 12.0015 0 8.10691 0.4942 6.22899C0.770871 5.20104 1.60125 4.37066 2.60943 4.09399C4.48753 3.59961 11.9998 3.59961 11.9998 3.59961C11.9998 3.59961 19.5122 3.59961 21.3903 4.11358ZM15.8549 12.0016L9.60788 15.5996V8.40355L15.8549 12.0016Z"/>
+										</g>
+									</svg>										
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</section>
+      </main>
+      <footer class="footer">
+	<div class="footer__container">
+		 <div class="footer__left">
+			 <div class="footer__top">
+				 <a href="#" class="footer__logo"><img src="images/logo-footer.svg" alt="logo"></a>
+				 <ul class="footer__social social">
+					 <li class="social__item">
+						 <a href="#" target="_blank" class="social__link"><img src="images/whatsapp.svg" alt="Image"></a>
+					 </li>
+					 <li class="social__item">
+						 <a href="#" target="_blank" class="social__link"><img src="images/Messanger.svg" alt="Image"></a>
+					 </li>
+					 <li class="social__item">
+						 <a href="#" target="_blank" class="social__link"><img src="images/Facebook.svg" alt="Image"></a>
+					 </li>
+					 <li class="social__item">
+						 <a href="#" target="_blank" class="social__link"><img src="images/Twitter.svg" alt="Image"></a>
+					 </li>
+					 <li class="social__item">
+						 <a href="#" target="_blank" class="social__link"><img src="images/YouTube.svg" alt="Image"></a>
+					 </li>
+				 </ul>
+				 <p class="footer__text">Createx Construction Bureau has been successfully operating in the USA 
+					 construction market since 2000. We are proud to offer you quality construction and exemplary service.
+					 Our mission is to set the highest standards for construction sphere.
+				 </p>
+			 </div>
+			 <form action="#" class="footer-form">
+				 <h4 class="footer-form__title">Let’s stay in touch</h4>
+				 <div class="footer-form__item">
+					 <input data-required="true" type="email" name="email" placeholder="Your email address" class="contact__input contact__input--form">
+					 <button type="submit" class="learn-block__link footer-form__button">subscribe</button>
+				 </div>
+				 <p class="footer-form__text">*Subscribe to our newsletter to receive communications and early updates from Createx Construction Bureau.</p>
+			 </form>
+		 </div>
+		 <div class="footer__content">
+			 <adress class="footer-adress">
+				 <h5 class="footer-title">HEAD OFFICE</h5>
+				 <span class="footer-adress__item">
+					 <span class="footer-adress__name">Address:</span>
+					 8502 Preston Rd. Inglewood, New York
+				 </span>
+				 <span class="footer-adress__item">
+					 <span class="footer-adress__name">call</span>
+					 <a href="tel:4055550128">(405) 555-0128</a>
+				 </span>
+				 <span class="footer-adress__item">
+					 <span class="footer-adress__name">Email:</span>
+					 <a href="mailto:hello@createx.com">hello@createx.com</a>
+				 </span>
+			 </adress>
+			 <div class="footer__block footer__nav">
+				 <div class="footer__menu menu-footer">
+					 <h5 class="footer-title">WHO WE ARE</h5>
+					 <ul class="menu-footer__item">
+						 <li class="menu-footer__cont">
+							 <a href="#" class="menu-footer__link">About Us</a>
+						 </li>
+						 <li class="menu-footer__cont">
+							 <a href="#" class="menu-footer__link">Available Positions</a>
+						 </li>
+						 <li class="menu-footer__cont">
+							 <a href="#" class="menu-footer__link">Contacts</a>
+						 </li>
+					 </ul>
+				 </div>
+				 <div class="footer__menu menu-footer">
+					 <h5 class="footer-title">OUR EXPERIENCE</h5>
+					 <ul class="menu-footer__item">
+						 <li class="menu-footer__cont">
+							 <a href="#" class="menu-footer__link">Services</a>
+						 </li>
+						 <li class="menu-footer__cont">
+							 <a href="#" class="menu-footer__link">work</a>
+						 </li>
+						 <li class="menu-footer__cont">
+							 <a href="#" class="menu-footer__link">news</a>
+						 </li>
+					 </ul>
+				 </div>
+			 </div>
+		 </div>
+		 <small class="footer__copyryght">
+			 &copy;&nbsp;All rights reserved. Made with <span>by Createx Studio </span>
+		 </small>
+	</div>
+	<a href="#" class="to-top">
+	 <span class="to-top__text">Go to top</span>
+	 <span class="to-top__icon">
+		 <img src="images/to-top.svg" alt="Image">
+	 </span>
+ </a>
+ </footer>
+    </div>
+
+    
+  </body>
+</html>
+
